@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Magic Potion Shop</title>
+    
+</head>
+<body>
+    <h1 style="color: blueviolet; font-size: 2rem; text-align: center;"> The Magic Shop</h1>
+    <script>
+        let userinput =prompt(`what is your name?`)
+ let age =prompt(`how old are you?`)
+ let element=prompt(`what is your favorite element?
+    water
+    fire
+    earth
+    air`)
+    if(element === null){ alert("please enter correctly!");
+        throw new error("invalid");}
+
+        alert(`welcome ${userinput}.
+    oh, it seems like you're ${age} years old.
+    ${element} can be a good choice. good luck!`)
+
+let potions=[`healing potion, mana elixir, invisibility draft, fire resistance`]
+let potionstock={
+    "healing potion":{ quantity:5, price:10},
+    "mana elixir ":{ quantity:3, price:15},
+    "invisibility draft":{ quantity:2, price:25},
+    "fire resistance":{ quantity:4, price:20},
+}
+
+prompt(` do u wanna start?`)
+let yes;
+if(yes){
+    alert(`ok.let's go!!:
+        but keep in mind that you have 50 golds.`)
+}
+let gold=50;
+let quantity=40
+let difference=gold-quantity
+let price=70
+let running=true;
+while(running){
+const choice=prompt(` select one:
+    1> "view stock,
+    2> "sell a potion "
+    3> "gingili bilbili"
+    for coming back to home enter" end "`)
+if(choice===null){
+    alert("invalid! shop closed")
+ }
+switch(choice){
+    case"1":
+    prompt(`this is an old diamond. i found it on iverest.😄 
+        now it's yours. you can buy`);
+    alert(`congratulations. you bought the diamond
+        now you have ${difference} gold.`)
+
+    break;
+case "2":
+    prompt("which potion whould you like to sell?");
+    prompt("sounds good..i will buy it with 30 golds")
+            alert(`now i have 80 gold 🥰`)
+    break;
+
+    case "3":
+        prompt("this is an special item which your gold is not enough for it.sorry")
+        alert(`you don't have enough gold!end the game`)
+    break;
+
+    case"end":
+    alert(` dear ${userinput}, you bought an diamond and your price is 40
+    and you sold your item as well..  thank you for it
+    have a nice day ${userinput}💛`)
+    }
+}
+    </script>
+</body>
+</html>
